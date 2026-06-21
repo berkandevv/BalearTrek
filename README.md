@@ -40,13 +40,26 @@ entorno Docker de desarrollo junto con el backend (Laravel) y el frontend
 - Git
 - Docker Desktop o Docker Engine con Docker Compose
 
-## Arranque rápido
+## Instalación
 
-Clona el repositorio y, con Docker iniciado, ejecuta:
+Clona el repositorio incluyendo los submódulos (`backend` y `frontend`):
 
 ```bash
-git clone git@github.com:berkandevv/BalearTrek.git
+git clone --recurse-submodules git@github.com:berkandevv/BalearTrek.git
 cd BalearTrek
+```
+
+Si ya habías clonado el repositorio sin los submódulos:
+
+```bash
+git submodule update --init --recursive
+```
+
+## Arranque rápido
+
+Con Docker iniciado, ejecuta:
+
+```bash
 ./start-demo.sh
 ```
 
